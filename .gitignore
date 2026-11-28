@@ -1,0 +1,18 @@
+# Native build outputs
+/axiomc
+/xorshift
+*.o
+*.elf
+*.exe
+# Cache and benchmark outputs
+__pycache__/
+.pytest_cache/
+*.pyc
+/bench/native/
+/official/polybench-c/
+/official/results/
+/reports/
+# Local development artifacts
+.DS_Store
+.vscode/
+.idea/
