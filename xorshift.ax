@@ -1,0 +1,13 @@
+// Axiom 0.1: a 32-bit xorshift benchmark
+// Example: ./xorshift 15000000 123456789
+module xorshift;
+let count: u32 = arg(1);
+let x: u32 = arg(2);
+let i: u32 = 0;
+while i < count {
+    x = x ^ (x << 13);
+    x = x ^ (x >> 17);
+    x = x ^ (x << 5);
+    i = i + 1;
+}
+print x;
