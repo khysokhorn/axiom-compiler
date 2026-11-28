@@ -1,0 +1,13 @@
+{
+  "suite": "PolyBench/C 4.2.1 beta",
+  "source": "https://github.com/MatthiasJReisinger/PolyBenchC-4.2.1.git",
+  "pinned_sha": "3e872547cef7e5c9909422ef1e6af03cf4e56072",
+  "status": "BLOCKED",
+  "axiom_status": "UNSUPPORTED",
+  "axiom_speedup": null,
+  "notes": [
+    "Axiom has typed scalar native functions and bounded arrays, but still lacks decimal f64 output and full C/PolyBench semantics; official Axiom workloads remain unsupported.",
+    "Do not quote any performance ratio until Axiom implementation has verified equivalent results and matched kernel-only timing."
+  ],
+  "reason": "Could not retrieve the pinned official benchmark checkout: fatal: unable to access 'https://github.com/MatthiasJReisinger/PolyBenchC-4.2.1.git/': Could not resolve host: github.com"
+}
