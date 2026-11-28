@@ -1,0 +1,3 @@
+# Prototype human-supervisor allowlist; these are reviewed out-of-band.
+allow argv
+allow stdout
